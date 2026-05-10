@@ -1,0 +1,11 @@
+  786  pwd
+  787  cd ~
+  788  cd Desktop/
+  789  ls -latr ; mkdir cs149 ; cd cs149
+  790  git init
+  791  git clone git@github.com:reenaboddukuri/cs149.git
+  792  mkdir WS_bonus
+  793  cd WS_bonus
+  794  git add .
+  795  wget -O out.pdf https://tinyurl.com/yy94jltt
+  796  ls -latr
