@@ -1,0 +1,14 @@
+  799  xcode-select --install
+  800  /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+  801  brew tap riscv/riscv
+  802  brew install riscv-tools
+  803  PATH=$PATH:/usr/local/opt/riscv-gnu-toolchain/bin
+  804  brew install qemu
+  805  cd ~
+  806  git clone git://g.csail.mit.edu/xv6-labs-2023
+  807  cd xv6-labs-2023
+  808  make qemu
+  809  ls
+  810  make qemu
+  811  sleep 10
+  812  make GRADEFLAGS=sleep grade
